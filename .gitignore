@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data and credentials
+/data/
+.env
+.env.*
+!.env.example
+.aws/
+printf '\n# Project data and credentials\n/data/\n.env\n.env.*\n!.env.example\n.aws/\n' >> .gitignore
