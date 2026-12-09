@@ -35,3 +35,33 @@ and credentials are excluded from version control.
 
 Preprocessing and Bedrock summarization implemented.
 Additional infrastructure and API development planned.
+
+# Git commands at start
+cd ~/bedrock-audio-insights
+git pull --ff-only
+git status
+
+# after changes
+git status
+git add <filename>
+git commit -m "Describe your changes"
+git push
+
+# verify repo
+
+git remote -v
+git branch -vv
+
+
+
+bedrock-audio-insights/
+├── .gitignore
+├── LICENSE
+├── README.md
+├── requirements.txt
+├── github-project-tickets.csv
+├── import_tickets.py
+├── src/
+│   ├── step4_preprocess.py
+│   └── step5_bedrock.py
+└── data/                     # Local only
