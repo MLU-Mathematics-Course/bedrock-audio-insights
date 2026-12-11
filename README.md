@@ -1,4 +1,4 @@
-# Bedrock Audio Insights
+# Bedrock Audio Insights - Project 2
 
 Serverless audio conversation analysis on AWS using
 Amazon Transcribe, Amazon Bedrock, AWS Step Functions,
